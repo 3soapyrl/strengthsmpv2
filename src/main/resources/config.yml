@@ -1,0 +1,80 @@
+# ============================================================
+#   StrengthSMP v2 Configuration  |  Paper 26.1.2
+# ============================================================
+
+max-strength: 5
+min-strength: -5
+starting-strength: 0
+strength-per-kill: 1
+strength-lost-on-pvp-death: 1
+
+# When a player at max strength kills someone, the bonus drops as a token
+overflow-drop: true
+
+# Environmental deaths drop strength as a token on the ground
+env-death:
+  enabled: true
+  strength-dropped: 1
+
+# Ban when strength goes below min-strength
+ban-on-negative-limit:
+  enabled: true
+  message: "You have been banned from StrengthSMP.\nYour strength dropped below the minimum limit."
+
+# Anti-farming
+anti-farming:
+  enabled: true
+  cooldown-seconds: 300
+
+# Strength Token (NO crafting recipe - obtained via withdrawal or drops only)
+strength-token:
+  strength-per-token: 1
+
+# Revive Beacon Recipe:
+# D = Diamond Block, A = Enchanted Golden Apple, S = Strength Token
+# D S D
+# S A S
+# D S D
+revive-beacon:
+  enabled: true
+
+# Max totems a player can hold in their inventory at once (not counting ender chest)
+totem-limit: 3
+
+# Scoreboard
+scoreboard:
+  enabled: true
+  title: "&c&lStrength SMP"
+  update-ticks: 20
+
+# Messages
+messages:
+  prefix: "&8[&c&lStrengthSMP&8] &r"
+  kill: "&aYou killed &e{victim}&a! Strength: &c{old} &7→ &a{new}"
+  kill-overflow: "&aYou killed &e{victim}&a but you're at max strength! &6A token dropped at their location."
+  death-pvp: "&cYou were killed by &e{killer}&c! Strength: &a{old} &7→ &c{new}"
+  death-env: "&cYou died! &7Strength &c{dropped} &7dropped as a token."
+  death-env-none: "&cYou died! &7No strength to drop."
+  token-used: "&aStrength Token consumed! Strength: &c{old} &7→ &a{new}"
+  token-at-max: "&cYou are at max strength (+5)! Token returned."
+  token-blocked: "&cYou cannot store Strength Tokens in containers!"
+  anti-farm: "&cYou must wait before gaining strength from &e{victim}&c again."
+  withdraw-usage: "&cUsage: /withdraw strength <amount>"
+  withdraw-done: "&aWithdrawn &6{amount}&a strength token(s). Strength: &c{old} &7→ &a{new}"
+  withdraw-too-much: "&cYou don't have enough strength to withdraw &6{amount}&c."
+  withdraw-min: "&cWithdraw amount must be at least 1."
+  no-permission: "&cYou don't have permission."
+  player-not-found: "&cPlayer not found."
+  strength-set: "&aSet &e{player}&a's strength to &6{amount}&a."
+  config-reloaded: "&aConfig reloaded."
+  top-header: "&8&m------&r &6&lStrength Leaderboard &8&m------"
+  top-entry: " &7{rank}. &e{player} &8— &c{strength} strength"
+  top-footer: "&8&m----------------------------"
+  crystal-blocked: "&cEnd Crystals are banned from combat!"
+  anchor-blocked: "&cRespawn Anchors cannot be used in this world!"
+  strength2-blocked: "&cStrength II potions are banned! Only Strength I is allowed."
+  totem-limit: "&cYou cannot carry more than 3 Totems of Undying!"
+  revive-title: "&c&lRevive a Banned Player"
+  revive-no-banned: "&7No banned players to revive."
+  revive-success: "&aSuccessfully revived &e{player}&a!"
+  revive-fail: "&cFailed to revive &e{player}&c."

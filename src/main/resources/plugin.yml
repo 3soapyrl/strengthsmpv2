@@ -1,0 +1,48 @@
+name: StrengthSMP
+version: '${project.version}'
+main: com.strengthsmp.StrengthSMP
+api-version: '26.1'
+description: Strength SMP v2 for Paper 26.1.2
+author: YourName
+
+commands:
+  strength:
+    description: View your or another player's strength.
+    usage: /strength [player]
+    permission: strengthsmp.use
+
+  setstrength:
+    description: Set a player's strength (admin).
+    usage: /setstrength <player> <amount>
+    permission: strengthsmp.admin
+
+  strengthreload:
+    description: Reload the plugin config.
+    usage: /strengthreload
+    permission: strengthsmp.admin
+
+  strengthtop:
+    description: View the strength leaderboard.
+    usage: /strengthtop
+    permission: strengthsmp.use
+
+  withdraw:
+    description: Withdraw your own strength as a physical token.
+    usage: /withdraw strength <amount>
+    permission: strengthsmp.use
+
+  revive:
+    description: Open the revive GUI to unban a player.
+    usage: /revive
+    permission: strengthsmp.use
+
+permissions:
+  strengthsmp.use:
+    description: Basic player commands.
+    default: true
+  strengthsmp.admin:
+    description: Admin commands.
+    default: op
+  strengthsmp.bypass.antifarm:
+    description: Bypass anti-farm cooldown.
+    default: op
